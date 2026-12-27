@@ -2,9 +2,11 @@
 
 Türkiye'nin temel makroekonomik göstergelerini Yapı Kredi Bankası (YKBNK) hissesiyle bir araya getiren analiz paneli. İlk sürümü Power BI ile hazırlandı, bu depoda tarayıcıda açılan güncel sürümü var.
 
-**Canlı panel:** https://KULLANICIADI.github.io/ykbnk-panel/
+**Canlı panel:** https://bugrametin.github.io/ykbnk-panel/
 
-![Genel görünüm](gorseller/1-genel-gorunum.png)
+**Power BI sürümü (veriler Haziran 2026):** [Raporu aç](https://app.powerbi.com/view?r=eyJrIjoiNDU2MmFjZTgtZGNhMS00ZDgxLWJlMmMtNGZkMjFlMjBkNjc3IiwidCI6IjgxYWMzZmNiLTBlMzQtNDJmNS1iZThlLTdiOGQyMjg2MGUxYiIsImMiOjl9)
+
+![Genel görünüm](1-genel-gorunum.png)
 
 ## Öne çıkan bulgular
 
@@ -21,9 +23,9 @@ Türkiye'nin temel makroekonomik göstergelerini Yapı Kredi Bankası (YKBNK) hi
 | YKBNK şirket analizi | Fiyat, beta, P/D, çeyreklik net kâr, ROE, ROA, yabancı para kredi/mevduat oranı |
 | Veri ve kaynaklar | Her değerin tarihi ve kaynağı |
 
-![Makroekonomik analiz](gorseller/2-makroekonomik-analiz.png)
+![Makroekonomik analiz](2-makroekonomik-analiz.png)
 
-![YKBNK şirket analizi](gorseller/3-ykbnk-sirket-analizi.png)
+![YKBNK şirket analizi](3-ykbnk-sirket-analizi.png)
 
 ## Yöntem
 
